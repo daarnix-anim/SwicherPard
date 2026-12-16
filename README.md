@@ -2,7 +2,7 @@
 
 Набрали `Ghbdtn? vbh!` и заметили это в конце фразы? Дважды нажмите **Ctrl**, чтобы получить **Привет, мир!** SwicherPard исправляет раскладку RU ↔ EN, записывает короткие фразы на русском и переводит речь на английский. Всё это работает локально.
 
-**[Скачать SwicherPard 0.9.1-beta для Windows x64](https://github.com/daarnix-anim/SwicherPard/releases/download/v0.9.1-beta/SwicherPard-0.9.1-beta-x64-Setup.exe)** · [Что изменилось и SHA-256](https://github.com/daarnix-anim/SwicherPard/releases/tag/v0.9.1-beta) · [Все версии](https://github.com/daarnix-anim/SwicherPard/releases)
+**[Скачать SwicherPard 0.9.2 для Windows x64](https://github.com/daarnix-anim/SwicherPard/releases/download/v0.9.2/SwicherPard-0.9.2-x64-Setup.exe)** · [Что изменилось и SHA-256](https://github.com/daarnix-anim/SwicherPard/releases/tag/v0.9.2) · [Все версии](https://github.com/daarnix-anim/SwicherPard/releases)
 
 Для Windows 10 и 11 x64. Модель Whisper Base входит в установщик. Для установки в свой профиль права администратора не нужны.
 
@@ -27,6 +27,8 @@
 ## Диктовка и перевод
 
 Удерживайте F8 или F9 и говорите после появления индикатора «ЗАПИСЬ». Отпустите клавишу и дождитесь «СКОПИРОВАНО». Проверьте результат и вставьте его через **Ctrl+V**. Программа сама не отправляет сообщения. Одна запись ограничена 15 секундами.
+
+При переводе сначала проверьте крупный русский текст вверху плашки. Английский перевод появится ниже мелким шрифтом. В буфер попадёт только перевод. При диктовке программа показывает и копирует русский текст.
 
 ![Настройка клавиш и индикатора записи](images/voice.png)
 
